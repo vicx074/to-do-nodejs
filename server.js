@@ -3,6 +3,8 @@ const url = require("url"); //isso url
 
 let todos = []; //lista que vai ser nosso 'banco de dados'
 
+
+//na hora de criar o server temos o req e o res req requisição(tudo oq o cliente envia) e res resposta (a resposta q o server devolve)
 const server = http.createServer((req, res) => {
 
   console.log(req.method, req.url);
